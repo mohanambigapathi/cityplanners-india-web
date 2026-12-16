@@ -8,8 +8,8 @@
   <link rel="canonical" href="https://cityplanners.in" />
 
   <!-- Leaflet Interactive Map CSS & JS (Zero API Key Required) -->
-  <link rel="stylesheet" href="https://unpkg.com" crossorigin="" />
-  <script src="https://unpkg.com" crossorigin=""></script>
+<link rel="stylesheet" href="https://cloudflare.com" />
+<script src="https://cloudflare.com"></script>
 
   <style>
     :root {
@@ -151,3 +151,122 @@
       { title: "Pavement Investigations along ECR Link Road (20 Trial Pits up to 1.2m Depth)", location: "ECR, Chennai, Tamil Nadu", category: "chennai", cost: "Geotechnical", lat: 12.9516, lng: 80.2462 },
       { title: "Layout Drawings & Combined Field Measurement Sketches (500 Acres Industrial & Residential)", location: "Medavakkam & Somangalam, Chennai", category: "chennai", cost: "500 Acres", lat: 12.9171, lng: 80.1923 },
       { title: "Six Laning of Poonamallee – Wallajapet BOT Section of NH-4 (Km 13.8 to 106.8)", location: "Poonamallee – Wallajapet, Tamil Nadu", category: "bot", cost: "$195.31M", lat: 13.0473, lng: 80.0945 },
+      { title: "Six Laning of Chennai – Tada BOT Section of NH-5", location: "Chennai – Tada, Tamil Nadu", category: "bot", cost: "$132.81M", lat: 13.5240, lng: 80.0320 },
+      { title: "Six Laning of Krishnagiri – Hosur BOT Section of NH-7 (59.87 km)", location: "Krishnagiri – Hosur, Tamil Nadu", category: "bot", cost: "$144.53M", lat: 12.6260, lng: 78.0210 },
+      { title: "Four Laning of Coimbatore – Mettupalayam BOT Section of NH-67 (50 km)", location: "Coimbatore, Tamil Nadu", category: "bot", cost: "$89.69M", lat: 11.1500, lng: 76.9500 },
+      { title: "Four Laning of Trichy – Karaikudi & Trichy Bypass Section of NH-210 (DBFOT Annuity)", location: "Trichy, Tamil Nadu", category: "bot", cost: "$58.44M", lat: 10.7905, lng: 78.7047 },
+      { title: "Salem – Ulundurpet, Pondicherry – Tindivanam, Trichy – Dindigul & Trichy – Karur BOT Sections", location: "Tamil Nadu & Puducherry", category: "bot", cost: "$165.78M", lat: 11.6643, lng: 78.1460 },
+      { title: "Traffic Study Report — Salem to Chengapalli Section of NH-47 (Km 0/100 to 100/100, BOT Basis)", location: "Salem – Chengapalli, Tamil Nadu", category: "bot", cost: "BOT Traffic Study", lat: 11.3500, lng: 77.6500 },
+      { title: "Traffic Study for Salem – Chinna Salem (NH-68), Trichy – Dindigul (NH-45) & Madurai – Tuticorin (NH-45B)", location: "Central & South Tamil Nadu", category: "bot", cost: "BOT Corridor", lat: 9.9252, lng: 78.1198 },
+      { title: "Detailed Traffic Studies: Trichy–Dindigul (NH-45), Dindigul–Samayanallore (NH-7) & Namakkal–Karur (NH-7)", location: "Dindigul & Namakkal, Tamil Nadu", category: "bot", cost: "Traffic Study", lat: 10.3673, lng: 77.9803 },
+      { title: "Traffic Volume Count & Origin-Destination Survey for Avinashi – Pollachi Road (SH-19, 72 km)", location: "Avinashi – Pollachi, Tamil Nadu", category: "survey", cost: "72 km TVC & OD", lat: 10.8500, lng: 77.1500 },
+      { title: "Traffic Study & Concession Revenue Estimation — Bangalore to Nelamangala BOT Section of NH-4", location: "Bengaluru, Karnataka", category: "bot", cost: "BOT Revenue & BOQ", lat: 13.0998, lng: 77.3936 },
+      { title: "Six Laning of Vijayawada – Chilakaluripet BOT Sections", location: "Vijayawada, Andhra Pradesh", category: "bot", cost: "$27.34M", lat: 16.5062, lng: 80.6480 },
+      { title: "Post-Bid Traffic Volume Count Services — 4-Laning of Sangareddy MH/KN Border Section of NH-9", location: "Sangareddy, Telangana", category: "bot", cost: "Post-Bid TVC", lat: 17.6194, lng: 78.0816 },
+      { title: "Traffic Surveys for Proposed Railway Over Bridge (ROB) in Renigunta Urban Area", location: "Renigunta, Andhra Pradesh", category: "survey", cost: "ROB Traffic Study", lat: 13.6500, lng: 79.5167 },
+      { title: "Traffic Surveys, Benkelman Beam Deflection (BBD) & Axle Load Tests — Thrissur to Edappally (NH-47)", location: "Thrissur – Kochi, Kerala", category: "survey", cost: "72 km BBD & Axle", lat: 10.2500, lng: 76.3000 },
+      { title: "Six Laning of Delhi – Agra BOT Section of NH-2 (179.5 km)", location: "Delhi, Haryana & Uttar Pradesh", category: "bot", cost: "$460.16M", lat: 27.6000, lng: 77.6000 },
+      { title: "Four Laning of Ghaziabad – Aligarh BOT Section of NH-91 (126.3 km)", location: "Ghaziabad – Aligarh, Uttar Pradesh", category: "bot", cost: "$315.47M", lat: 28.2000, lng: 77.8500 },
+      { title: "Four Laning of Beawar – Pali – Pindwara BOT Section of NH-11 (244.12 km)", location: "Beawar – Pali, Rajasthan", category: "bot", cost: "$393.28M", lat: 25.7500, lng: 73.5000 },
+      { title: "Four Laning of Kota – Jhalawar BOT Section of NH-12 (Km 256.55 to 346.54)", location: "Kota – Jhalawar, Rajasthan", category: "bot", cost: "$79.69M", lat: 24.8500, lng: 76.0000 },
+      { title: "Zirakpur – Parwanoo BOT Section of NH-22", location: "Punjab, Haryana & Himachal Pradesh", category: "bot", cost: "$64.38M", lat: 30.7500, lng: 76.8800 },
+      { title: "Detailed Traffic Study for Main & Satellite Toll Plaza Locations — Jalandhar to Amritsar NH-1 (4-Lane BOT)", location: "Jalandhar – Amritsar, Punjab", category: "bot", cost: "Toll Plaza Study", lat: 31.4800, lng: 75.2000 },
+      { title: "Four Laning of Pune – Solapur BOT Section of NH-9 (Package I — 110.4 km & Package II — 104.6 km)", location: "Pune – Solapur, Maharashtra", category: "bot", cost: "$228.91M Combined", lat: 18.1000, lng: 74.9000 },
+      { title: "Six Laning of Dankuni – Balasore BOT Section of NH-6 (Km 17.6 to 129.0)", location: "Dankuni – Balasore, West Bengal & Odisha", category: "bot", cost: "$163.59M", lat: 22.4000, lng: 87.6500 },
+      { title: "Topographical Survey using Total Station & GPS for 3,800 Acres — Kajalgaon Township Project", location: "Sidli Circle, Chirang District, Assam", category: "survey", cost: "3,800 Acres GPS", lat: 26.5200, lng: 90.4800 }
+    ];
+
+    const map = L.map('project-map').setView([20.5937, 78.9629], 5);
+    L.tileLayer('https://{s}about:sanitized{z}/{x}/{y}{r}.png', {
+      attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+      maxZoom: 18
+    }).addTo(map);
+
+    const markers = [];
+
+    function getMarkerColor(cat) {
+      if (cat === 'chennai') return '#e67e22';
+      if (cat === 'survey') return '#15803d';
+      return '#1e4b7a';
+    }
+
+    projects.forEach((p, idx) => {
+      const marker = L.circleMarker([p.lat, p.lng], {
+        radius: 8,
+        fillColor: getMarkerColor(p.category),
+        color: '#ffffff',
+        weight: 2,
+        opacity: 1,
+        fillOpacity: 0.9
+      }).addTo(map);
+
+      marker.bindPopup(`
+        <div style="min-width:210px;">
+          <strong style="color:#0f2942; font-size:0.95rem;">${p.title}</strong><br/>
+          <span style="color:#6b7280; font-size:0.82rem;">📍 ${p.location}</span><br/>
+          <span style="display:inline-block; margin-top:5px; background:#f3f4f6; padding:2px 6px; border-radius:4px; font-weight:700; font-size:0.78rem;">${p.cost}</span>
+        </div>
+      `);
+      markers.push({ marker, category: p.category });
+    });
+
+    function focusMap(idx) {
+      const p = projects[idx];
+      document.getElementById('project-map').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      map.setView([p.lat, p.lng], p.category === 'chennai' ? 12 : 8);
+      markers[idx].marker.openPopup();
+    }
+
+    function renderCards(filter) {
+      const grid = document.getElementById('project-grid');
+      grid.innerHTML = '';
+
+      projects.forEach((p, idx) => {
+        if (filter !== 'all' && p.category !== filter) return;
+
+        const badgeLabel = p.category === 'chennai' ? 'Chennai & OMR' : (p.category === 'survey' ? 'Survey & Investigation' : 'BOT & Highway Study');
+        const badgeClass = p.category === 'chennai' ? 'chennai' : (p.category === 'survey' ? 'survey' : '');
+
+        const card = document.createElement('div');
+        card.className = 'project-card';
+        card.innerHTML = `
+          <div>
+            <div class="badge-row">
+              <span class="cat-badge ${badgeClass}">${badgeLabel}</span>
+              <span class="cost-tag">${p.cost}</span>
+            </div>
+            <h3>${p.title}</h3>
+          </div>
+          <div class="project-meta">
+            <span>📍 ${p.location}</span>
+            <a class="zoom-link" onclick="focusMap(${idx})">View on Map →</a>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function filterProjects(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderCards(cat);
+
+      markers.forEach(m => {
+        if (cat === 'all' || m.category === cat) {
+          m.marker.addTo(map);
+        } else {
+          map.removeLayer(m.marker);
+        }
+      });
+
+      if (cat === 'chennai') {
+        map.setView([12.98, 80.18], 10);
+      } else {
+        map.setView([20.5937, 78.9629], 5);
+      }
+    }
+
+    renderCards('all');
+  </script>
+</body>
+</html>
