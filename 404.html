@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>Redirecting – CityPlanners</title>
+  <script>
+    (function () {
+      var path = window.location.pathname.toLowerCase().replace(/\/+$/, "");
+      var search = window.location.search.toLowerCase();
+
+      var routes = {
+        "/services": "/services.html",
+        "/surveys": "/traffic-survey-chennai.html",
+        "/about-us": "/about.html",
+        "/about": "/about.html",
+        "/contact": "/contact.html",
+        "/projects": "/projects.html",
+        "/careers": "/about.html",
+        "/login": "/"
+      };
+
+      // Handle legacy /products?category=... URLs
+      if (path === "/products") {
+        if (search.indexOf("road-traffic") !== -1 || search.indexOf("traffic") !== -1) {
+          window.location.replace("/traffic-survey-chennai.html");
+          return;
+        }
+        if (search.indexOf("building") !== -1) {
+          window.location.replace("/buildings.html");
+          return;
+        }
+        window.location.replace("/services.html");
+        return;
+      }
+
+      var target = routes[path] || "/";
+      window.location.replace(target);
+    })();
+  </script>
+  <meta http-equiv="refresh" content="2;url=https://cityplanners.in/" />
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; padding: 60px 20px; color: #0b1f3a;">
+  <h2>Redirecting to CityPlanners...</h2>
+  <p>If you are not redirected automatically, <a href="https://cityplanners.in/" style="color: #123c70; font-weight: bold;">click here to visit CityPlanners</a>.</p>
+</body>
+</html>
